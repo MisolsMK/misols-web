@@ -16,12 +16,12 @@
 <link rel="icon" href="assets/misols-logo.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="en" href="en/index.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/site.css?v=20261213a">
+<link rel="stylesheet" href="css/site.css?v=20261213b">
 </head>
 <body>
 <header class="top">
   <div class="in nav">
-    <a class="brand" href="index.html" aria-label="Misols 홈"><img src="assets/misols-logo.svg" alt="" width="44" height="28">Misols <span class="ko">마이솔스</span></a>
+    <a class="brand" href="index.html" aria-label="Misols 홈"><img src="assets/misols-logo.svg" alt="" width="44" height="28">Misols <span class="ko">마이솔스<i class="ipa">[ˈmaɪ.sols]</i></span></a>
     <nav class="menu" id="menu" aria-label="주 메뉴"><a href="company.html">회사</a><a href="technology.html">기술</a><a href="solutions.html">솔루션</a><a href="software.html">소프트웨어</a><a href="news.html">소식</a><a href="resources.html">자료실</a><a href="join.html">함께하기</a></nav>
     <a class="langsw" href="en/index.html" hreflang="en" aria-label="English">EN</a>
     <a class="btn fill" href="join.html#contact">문의하기</a>
@@ -63,14 +63,15 @@
 .biz a.main .go{color:#8fd0ff}
 @media(max-width:960px){.biz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.biz{grid-template-columns:1fr}}
-.road{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
-.road::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.road{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:34px;position:relative}
+.road li::after{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line);z-index:-1}
+.road li{z-index:0}
 .road li{position:relative;padding:30px 14px 0 0}
 .road li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
 .road li:last-child::before{background:var(--acc)}
 .road b{display:block;font-size:22px;font-weight:800;color:var(--acc)}
 .road span{display:block;font-size:14.5px;color:var(--mute);margin-top:4px}
-@media(max-width:900px){.road{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}}
+@media(max-width:900px){.road{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
 @media(max-width:520px){.road{grid-template-columns:1fr 1fr}}
 .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
 .proof div{padding:22px 22px 8px 0}
@@ -87,7 +88,7 @@
 <section class="hero himg"><img class="hbg" src="assets/img/m-hero.jpg" alt="" width="1920" height="823" fetchpriority="high">
   <div class="in">
     <h1>보이지 않는 내부를,<br>해치지 않고 봅니다</h1>
-    <p class="sub">마이솔스는 방사선영상 원천기술 하나로 반도체 검사에서 의료 영상까지, 저선량 3D 영상의 새로운 표준을 만듭니다.</p>
+    <p class="sub">마이솔스는 방사선영상 원천기술 하나로 반도체 검사에서 의료 영상까지, 반도체 검사와 의료 영상에 쓰이는 저선량 3D 영상을 만듭니다.</p>
     <span class="motto">검사하되, 손상시키지 않는다</span>
     <div class="btns"><a class="btn fill" href="#future">우리가 그리는 미래</a><a class="btn" href="join.html">함께하기</a></div>
   </div>
@@ -105,7 +106,7 @@
     </div>
     <div class="answer">
       <p class="big">마이솔스는 이 딜레마를 풉니다. 광자 하나를 아끼는 물리로 선량을 낮추고, 그렇게 잃은 화질은 AI로 되찾습니다.</p>
-      <p class="mute">검출기 소재에서 판독 회로, 장비, 재구성 알고리즘, AI까지 직접 설계합니다. 그래서 같은 영상 코어가 반도체 검사와 의료 영상, 산업 검사를 함께 받칩니다.</p>
+      <p class="mute">검출기 소재에서 판독 회로, 장비, 재구성 알고리즘, AI까지 직접 설계합니다. 그래서 같은 영상 코어를 반도체 검사, 의료 영상, 산업 검사에 함께 씁니다.</p>
     </div>
   </div>
 </section>
@@ -138,26 +139,28 @@
 <section class="band">
   <div class="in">
     <h2>20년을 걸어온 길</h2>
-    <p class="lead">반도체 비파괴 검사 연구에서 시작해 의료 CT와 광자계수 검출기를 거쳐, 다시 반도체 검사로 돌아왔습니다. 우리에게 새로운 길이 아닙니다.</p>
+    <p class="lead">반도체 비파괴 검사 연구로 시작해 의료 CT와 광자계수 검출기를 개발했고, 이제 다시 반도체 검사로 돌아왔습니다.</p>
     <ol class="road">
-      <li><b>2006</b><span>반도체 비파괴 검사용 CT 연구</span></li>
-      <li><b>2010</b><span>SPIE 의료영상 학회 기조연설</span></li>
-      <li><b>2015</b><span>국산 고급형 CT 북미 출시</span></li>
-      <li><b>2019</b><span>RSNA에서 차세대 CT 공개</span></li>
-      <li><b>2021</b><span>이동형 광자계수 CT 미국 FDA 허가</span></li>
-      <li><b>2026</b><span>마이솔스 설립 · 반도체 검사로 귀환</span></li>
+      <li><b>2004–06</b><span>반도체 비파괴 검사용 CT 연구 · 삼성전자 휴먼테크논문대상 금상</span></li>
+      <li><b>2009–10</b><span>세계 최초 양성자 단층촬영 · SPIE Medical Imaging 기조연설</span></li>
+      <li><b>2013</b><span>차세대 광자계수 검출기 연구개발</span></li>
+      <li><b>2015</b><span>국내 최초 프리미엄 의료 CT 출시 (초고속 심장 촬영)</span></li>
+      <li><b>2019</b><span>차세대 이동형 광자계수 CT 세계 최초 공개</span></li>
+      <li><b>2021</b><span>차세대 이동형 광자계수 CT 미국 FDA 510(k) 허가</span></li>
+      <li><b>2023</b><span>초저선량 고해상도 치과 CT 개발 · 사이버보안 강화 검증을 거친 FDA 510(k) 허가 (국내 최초)</span></li>
+      <li><b>2026</b><span>마이솔스 설립</span></li>
     </ol>
-    <p class="note">2006~2025년은 창업자가 이전 소속에서 이끈 일입니다.</p>
+    <p class="note">2004~2023년은 창업자가 이전 소속에서 이끈 일입니다.</p>
   </div>
 </section>
 
 <section class="band mist">
   <div class="in">
-    <h2>밖에서 확인받고 있습니다</h2>
+    <h2>설립 후 기술력을 검증받고 있습니다</h2>
     <div class="proof">
-      <div><b>정부 R&amp;D 과제 2건</b><span class="mute">HBM 인라인 검사장비 과제를 단독으로 주관하고, 동영상 X선 AI 과제에 참여합니다.</span></div>
-      <div><b>RSNA 2026 구연 2건</b><span class="mute">세계 최대 영상의학 학회에서 차세대 GaN 광자계수 검출기 연구를 발표했습니다.</span></div>
-      <div><b>김포 기업부설연구소</b><span class="mute">X선 차폐실을 갖춘 연구소에서 장비를 만들고 시험합니다.</span></div>
+      <div><b>정부 과제 2건 수탁</b><span class="mute">설립 직후 창업성장기술개발 과제를 단독으로 주관하고, 스케일업 팁스 과제를 공동으로 수행하고 있습니다.</span></div>
+      <div><b>RSNA 2026 구연 2건</b><span class="mute">차세대 GaN 광자계수 검출기 연구를 북미영상의학회에서 구연으로 발표해 학술 검증을 받았습니다.</span></div>
+      <div><b>SBA 창업성장지원 기업 선정</b><span class="mute">서울창업허브 M+(마곡)에 입주해 2027년 1월 본점과 인공지능연구소를 옮길 예정입니다.</span></div>
     </div>
   </div>
 </section>
@@ -171,7 +174,7 @@
 
 <section class="band cta">
   <div class="in g2">
-    <div><h2>이 길을 함께 걸을 사람과 파트너를 찾습니다</h2><p>방사선 물리, 검출기, 정밀 기구, 재구성 알고리즘, AI를 다루는 사람들. 함께 검증할 팹과 병원, 연구기관.</p></div>
+    <div><h2>이 길을 함께 걸을 사람과 파트너를 찾습니다</h2><p>방사선 물리, 검출기, 정밀 기구, 재구성 알고리즘, AI를 다룰 사람을 찾습니다. 제품을 함께 검증할 팹과 병원, 연구기관도 찾습니다.</p></div>
     <div class="btns end"><a class="btn fill" href="join.html#careers">채용</a><a class="btn" href="join.html#partners">공동 연구 · 파트너</a></div>
   </div>
 </section>
@@ -190,7 +193,8 @@
     <p class="ainote">이 사이트의 장비 · 시설 이미지는 AI로 만든 개념 이미지이며 실제 제품과 다릅니다.</p>
   </div>
 </footer>
-<script src="js/posts.js?v=20261213a"></script>
-<script src="js/site.js?v=20261213a"></script>
+<script src="js/posts.js?v=20261213b"></script>
+<script src="js/feed.js?v=20261213b"></script>
+<script src="js/site.js?v=20261213b"></script>
 </body>
 </html>

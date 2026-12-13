@@ -328,3 +328,6 @@ main .where li p{margin-top:4px}
 .rnote{color:var(--mute)}
 .hero .rnote{color:rgba(255,255,255,.55)}
 .band.dark .gh{color:var(--acc)}
+/* 첫 페이지 발음기호 */
+.brand .ko{display:inline-flex;flex-direction:column;line-height:1.15}
+.brand .ipa{font-style:normal;font-size:11.5px;font-weight:500;color:var(--mute);letter-spacing:.02em;font-family:"Pretendard Variable",Pretendard,"Segoe UI","Noto Sans",sans-serif}

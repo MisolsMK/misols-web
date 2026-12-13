@@ -16,12 +16,12 @@
 <link rel="icon" href="../assets/misols-logo.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="ko" href="../index.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../css/site.css?v=20261213a">
+<link rel="stylesheet" href="../css/site.css?v=20261213b">
 </head>
 <body>
 <header class="top">
   <div class="in nav">
-    <a class="brand" href="index.html" aria-label="Misols home"><img src="../assets/misols-logo.svg" alt="" width="44" height="28">Misols</a>
+    <a class="brand" href="index.html" aria-label="Misols home"><img src="../assets/misols-logo.svg" alt="" width="44" height="28">Misols <span class="ko"><i class="ipa">[ˈmaɪ.sols]</i></span></a>
     <nav class="menu" id="menu" aria-label="Main menu"><a href="company.html">Company</a><a href="technology.html">Technology</a><a href="solutions.html">Solutions</a><a href="software.html">Software</a><a href="news.html">News</a><a href="resources.html">Resources</a><a href="join.html">Join us</a></nav>
     <a class="langsw" href="../index.html" hreflang="ko" aria-label="Korean">한국어</a>
     <a class="btn fill" href="join.html#contact">Contact</a>
@@ -62,14 +62,15 @@
 .biz a.main .go{color:#8fd0ff}
 @media(max-width:960px){.biz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.biz{grid-template-columns:1fr}}
-.road{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
-.road::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.road{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:34px;position:relative}
+.road li::after{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line);z-index:-1}
+.road li{z-index:0}
 .road li{position:relative;padding:30px 14px 0 0}
 .road li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
 .road li:last-child::before{background:var(--acc)}
 .road b{display:block;font-size:22px;font-weight:800;color:var(--acc)}
 .road span{display:block;font-size:14.5px;color:var(--mute);margin-top:4px}
-@media(max-width:900px){.road{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}}
+@media(max-width:900px){.road{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
 @media(max-width:520px){.road{grid-template-columns:1fr 1fr}}
 .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
 .proof div{padding:22px 22px 8px 0}
@@ -86,7 +87,7 @@
 <section class="hero himg"><img class="hbg" src="../assets/img/m-hero.jpg" alt="" width="1920" height="823" fetchpriority="high">
   <div class="in">
     <h1>Seeing inside,<br>without harm</h1>
-    <p class="sub">With one core radiation-imaging technology, Misols is setting a new standard for low-dose 3D imaging, from semiconductor inspection to medical imaging.</p>
+    <p class="sub">With one core radiation-imaging technology, Misols makes low-dose 3D imaging for semiconductor inspection and medical imaging.</p>
     <span class="motto">Inspect without damage</span>
     <div class="btns"><a class="btn fill" href="#future">The future we see</a><a class="btn" href="join.html">Join us</a></div>
   </div>
@@ -104,7 +105,7 @@
     </div>
     <div class="answer">
       <p class="big">Misols solves this dilemma. We lower the dose with physics that spends every photon wisely, and recover the lost image quality with AI.</p>
-      <p class="mute">We design the whole chain ourselves: sensor material, readout circuit, system, reconstruction and AI. That is why one imaging core can serve semiconductor inspection, medical imaging and industrial inspection alike.</p>
+      <p class="mute">We design the whole chain ourselves: sensor material, readout circuit, system, reconstruction and AI. So the same imaging core serves semiconductor inspection, medical imaging and industrial inspection.</p>
     </div>
   </div>
 </section>
@@ -137,26 +138,28 @@
 <section class="band">
   <div class="in">
     <h2>A 20-year path</h2>
-    <p class="lead">It began with research on CT for non-destructive semiconductor inspection, went through medical CT and photon-counting detectors, and has now come back to semiconductor inspection. This is not new ground for us.</p>
+    <p class="lead">It began with research on CT for non-destructive semiconductor inspection, moved on to medical CT and photon-counting detectors, and has now come back to semiconductor inspection.</p>
     <ol class="road">
-      <li><b>2006</b><span>Research on CT for semiconductor inspection</span></li>
-      <li><b>2010</b><span>Keynote at SPIE Medical Imaging</span></li>
-      <li><b>2015</b><span>High-end CT launched in North America</span></li>
-      <li><b>2019</b><span>Next-generation CT unveiled at RSNA</span></li>
-      <li><b>2021</b><span>Mobile photon-counting CT cleared by the US FDA</span></li>
-      <li><b>2026</b><span>Misols founded, back to semiconductor inspection</span></li>
+      <li><b>2004–06</b><span>CT research for non-destructive semiconductor inspection · Gold Prize, Samsung Humantech Paper Award</span></li>
+      <li><b>2009–10</b><span>World's first proton tomography · Keynote, SPIE Medical Imaging</span></li>
+      <li><b>2013</b><span>R&amp;D on next-generation photon-counting detectors</span></li>
+      <li><b>2015</b><span>Korea's first premium medical CT, capable of high-speed cardiac imaging</span></li>
+      <li><b>2019</b><span>World's first public showing of a next-generation mobile photon-counting CT</span></li>
+      <li><b>2021</b><span>US FDA 510(k) clearance for the next-generation mobile photon-counting CT</span></li>
+      <li><b>2023</b><span>Ultra-low-dose, high-resolution dental CT · FDA 510(k) clearance with enhanced cybersecurity review, a first in Korea</span></li>
+      <li><b>2026</b><span>Misols founded</span></li>
     </ol>
-    <p class="note">The work from 2006 to 2025 was led by our founder at his previous organizations.</p>
+    <p class="note">The work from 2004 to 2023 was led by our founder at his previous organizations.</p>
   </div>
 </section>
 
 <section class="band mist">
   <div class="in">
-    <h2>Recognized from outside</h2>
+    <h2>Our technology, validated since founding</h2>
     <div class="proof">
-      <div><b>Two government R&amp;D projects</b><span class="mute">We lead a national project on HBM in-line inspection and take part in a project on AI for video X-ray.</span></div>
-      <div><b>Two oral talks at RSNA 2026</b><span class="mute">We presented next-generation GaN photon-counting detector research at the world's largest radiology meeting.</span></div>
-      <div><b>Gimpo R&amp;D center</b><span class="mute">We build and test our systems in a research center with an X-ray shielded room.</span></div>
+      <div><b>Two government projects</b><span class="mute">Right after founding, we became sole lead of a startup growth R&amp;D project and a joint participant in a Scale-up TIPS project.</span></div>
+      <div><b>Two oral talks at RSNA 2026</b><span class="mute">Our next-generation GaN photon-counting detector research was peer reviewed and presented orally at the RSNA annual meeting.</span></div>
+      <div><b>Selected by SBA</b><span class="mute">Selected for the Seoul Business Agency startup growth program; our head office and AI lab will move to Seoul Startup Hub M+ in Magok in January 2027.</span></div>
     </div>
   </div>
 </section>
@@ -170,7 +173,7 @@
 
 <section class="band cta">
   <div class="in g2">
-    <div><h2>Looking for people and partners to walk this path with us</h2><p>People who work on radiation physics, detectors, precision mechanics, reconstruction and AI. Fabs, hospitals and research institutes to validate with us.</p></div>
+    <div><h2>Looking for people and partners to walk this path with us</h2><p>We are looking for people in radiation physics, detectors, precision mechanics, reconstruction and AI, and for fabs, hospitals and research institutes to validate our products with us.</p></div>
     <div class="btns end"><a class="btn fill" href="join.html#careers">Careers</a><a class="btn" href="join.html#partners">Research &amp; partners</a></div>
   </div>
 </section>
@@ -189,7 +192,7 @@
     <p class="ainote">Equipment and facility images on this site are AI-generated concept images and differ from actual products.</p>
   </div>
 </footer>
-<script src="../js/posts_en.js?v=20261213a"></script>
-<script src="../js/site.js?v=20261213a"></script>
+<script src="../js/posts_en.js?v=20261213b"></script>
+<script src="../js/site.js?v=20261213b"></script>
 </body>
 </html>

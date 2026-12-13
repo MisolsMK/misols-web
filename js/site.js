@@ -9,8 +9,13 @@
   }
 
   /* 게시판 공통 */
-  const POSTS = window.MISOLS_POSTS || [];
   const EN = document.documentElement.lang === 'en';
+  /* 블로그 자동 갱신 글(js/feed.js)을 합친다. 게시판에 이미 옮긴 글(같은 원문 주소)은 빼고 넣는다. */
+  const RAW = window.MISOLS_POSTS || [];
+  const HAVE = new Set(RAW.filter(p => p.l).map(p => p.l[1]));
+  const FEED = (window.MISOLS_FEED || []).filter(f => f && f.u && !HAVE.has(f.u))
+    .map(f => ({ id: f.id, c: f.c, d: f.d, t: f.t, b: [f.s || ''], l: [EN ? 'Read the original post' : '원문 보기', f.u], ext: 1 }));
+  const POSTS = RAW.concat(FEED);
   const T = EN ? { notice: 'Notice', news: 'News', talk: 'Talk', column: 'Column', count: n => `${n} post${n === 1 ? '' : 's'}`, pin: 'Pinned', none: 'No posts match.', newer: 'Newer', older: 'Older', back: 'Back to list', by: 'Misols', prev: 'Previous page', next: 'Next page', ex: 'example' }
                  : { notice: '공지사항', news: '뉴스', talk: '발표·논문', column: '기술 칼럼', count: n => `글 ${n}건`, pin: '고정', none: '맞는 글이 없습니다.', newer: '다음 글', older: '이전 글', back: '목록으로', by: '마이솔스', prev: '이전 쪽', next: '다음 쪽', ex: '예시' };
   const CAT = { notice: T.notice, news: T.news, talk: T.talk, column: T.column };
@@ -38,7 +43,7 @@
       if (page > pages) page = pages;
       const v = rows.slice((page - 1) * PER, page * PER);
       $('#cnt').textContent = T.count(rows.length);
-      $('#bl').innerHTML = v.length ? v.map(p => `<li class="${p.pin ? 'pin' : ''}"><a href="#post-${p.id}"><span class="no">${p.pin ? T.pin : p.id}</span><span class="${CLS[p.c]}">${CAT[p.c]}</span><span class="t">${esc(p.t)}${exTag(p)}</span><time datetime="${p.d}">${dot(p.d)}</time></a></li>`).join('') : `<li class="empty">${T.none}</li>`;
+      $('#bl').innerHTML = v.length ? v.map(p => `<li class="${p.pin ? 'pin' : ''}"><a href="#post-${p.id}"><span class="no">${p.pin ? T.pin : (p.ext ? '↗' : p.id)}</span><span class="${CLS[p.c]}">${CAT[p.c]}</span><span class="t">${esc(p.t)}${exTag(p)}</span><time datetime="${p.d}">${dot(p.d)}</time></a></li>`).join('') : `<li class="empty">${T.none}</li>`;
       $('#pager').innerHTML = `<button data-p="${page - 1}" ${page === 1 ? 'disabled' : ''} aria-label="${T.prev}">‹</button>` + Array.from({ length: pages }, (_, i) => `<button data-p="${i + 1}" ${i + 1 === page ? 'aria-current="page"' : ''}>${i + 1}</button>`).join('') + `<button data-p="${page + 1}" ${page === pages ? 'disabled' : ''} aria-label="${T.next}">›</button>`;
     };
     const showList = () => { postEl.hidden = true; listEl.hidden = false; list(); };
