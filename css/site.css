@@ -281,3 +281,50 @@ main .where li p{margin-top:4px}
 .tag.col{background:transparent;color:var(--acc);border-color:var(--acc)}
 #post .body .src{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
 #post .body .src a{color:var(--acc);font-weight:650}
+
+/* ===== v6.7 밝은 톤 (2026-12-13) — 기기 다크 모드와 상관없이 밝은 화면 ===== */
+:root,:root[data-theme=dark]{color-scheme:light;
+--bg:#ffffff;--ink:#0c1a33;--mute:#526178;--line:#d7e1ee;--mist:#f2f6fb;--card:#ffffff;--acc:#0070C0;--red:#c8102e}
+.brand{color:#002161}
+/* 페이지 머리: 남색 → 밝은 하늘빛 */
+.phero{background:linear-gradient(180deg,#eaf2fb 0%,#f6f9fd 100%);color:var(--ink);border-bottom:1px solid var(--line)}
+.phero h1{color:var(--navy)}
+.phero .crumb{color:var(--mute)}
+.phero .crumb a{color:var(--navy);border-bottom-color:rgba(0,33,97,.3)}
+.phero p{color:var(--mute)}
+.phero .btn{border-color:var(--navy);color:var(--navy);background:#fff}
+.phero .btn.fill{background:var(--navy);color:#fff}
+.phero .shot figcaption,.phero .artfig figcaption{color:var(--mute)}
+.pxbg{opacity:.38}
+/* 어두운 구역 → 옅은 회청색 구역 */
+.band.dark{background:var(--mist);color:var(--ink)}
+.band.dark .lead,.band.dark p.mute,.band.dark .note,.band.dark .legend,.band.dark figcaption,.band.dark .kpis span{color:var(--mute)}
+.band.dark .rule{border-color:var(--ink)}
+.band.dark figure img{border-color:var(--line)}
+.band.dark th,.band.dark td{border-color:var(--line)}.band.dark th{color:var(--mute)}
+.band.dark .steps li{border-color:var(--line)}.band.dark .steps li:first-child{border-top-color:var(--ink)}
+.band.dark .steps time,.band.dark .steps .when,.band.dark .ill{color:var(--acc)}
+.band.dark .btn{border-color:var(--navy);color:var(--navy);background:#fff}
+.band.dark .btn.fill{background:var(--navy);color:#fff}
+.band.dark .fut article,.band.dark .promise div{background:#fff;border-color:var(--line);box-shadow:0 10px 28px -22px rgba(0,33,97,.45)}
+.band.dark .fut p,.band.dark .promise span{color:var(--mute)}
+.band.dark .promise b,.band.dark .letter .sign{color:var(--navy)}
+.band.dark .letter .txt p{color:var(--ink)}
+.band.dark .letter img{border-color:var(--line)}
+.band.dark .artbox{background:#fff;border-color:var(--line);color:var(--acc)}
+.band.dark .why3{border-top-color:var(--ink)}
+.band.dark .why3 div+div{border-color:var(--line)}
+.band.dark .shot figcaption{color:var(--mute)}
+.band.dark .scene{box-shadow:0 12px 30px -20px rgba(0,33,97,.5)}
+/* 문의 띠: 남색 → 밝은 파랑 */
+.cta{background:linear-gradient(120deg,#e3eefb 0%,#f2f7fd 100%);color:var(--ink);border-top:1px solid var(--line)}
+.cta h2{color:var(--navy)}
+.cta p,.cta .mute{color:var(--mute)}
+.cta .btn{border-color:var(--navy);color:var(--navy);background:#fff}
+.cta .btn.fill{background:var(--navy);color:#fff}
+/* 바닥글: 짙은 남색 → 남색 */
+.foot{background:var(--navy)}
+.cta .more{color:var(--acc)}
+.rnote{color:var(--mute)}
+.hero .rnote{color:rgba(255,255,255,.55)}
+.band.dark .gh{color:var(--acc)}
