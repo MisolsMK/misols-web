@@ -146,6 +146,8 @@ td.hl{color:var(--acc);font-weight:700}
 .doc p.mute{font-size:14.5px;line-height:1.55}
 .doc .meta{font-size:13px;color:var(--mute);margin:8px 0 12px}
 .doc .btn{min-height:40px;padding:0 16px;font-size:14px}
+.doc .dl{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.doc .dl .more{font-size:14px;font-weight:600}
 .cov{aspect-ratio:1/1.414;border-radius:6px;background:linear-gradient(160deg,var(--c) 0 58%,#fff 58%);box-shadow:0 2px 0 rgba(0,0,0,.06),0 6px 14px rgba(0,33,97,.14);padding:9px 8px;display:flex;flex-direction:column;gap:6px;color:#fff;border:1px solid var(--line)}
 .cov img{width:22px;height:auto;border:0;background:none;border-radius:0}
 .cov b{font-size:11px;line-height:1.25;font-weight:800}
