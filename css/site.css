@@ -333,3 +333,11 @@ main .where li p{margin-top:4px}
 /* 첫 페이지 발음기호 */
 .brand .ko{display:inline-flex;flex-direction:column;line-height:1.15}
 .brand .ipa{font-style:normal;font-size:11.5px;font-weight:500;color:var(--mute);letter-spacing:.02em;font-family:"Pretendard Variable",Pretendard,"Segoe UI","Noto Sans",sans-serif}
+/* 머리 줄 정리 (2026-12-14) — 로고 · 메뉴 · 단추 글자가 줄바꿈되거나 눌리지 않게 */
+.brand,.menu a,.nav .btn,.langsw{white-space:nowrap}
+.brand,.brand img,.nav .btn,.langsw,.burger{flex-shrink:0}
+.brand .ipa{white-space:nowrap}
+@media(min-width:1021px) and (max-width:1300px){.nav{gap:18px}.menu{gap:2px;font-size:15px}.menu a{padding:8px 9px}.nav .btn{padding:0 15px}}
+@media(min-width:1021px) and (max-width:1240px){html[lang=en] .nav{gap:12px}html[lang=en] .menu{gap:0;font-size:14px}html[lang=en] .menu a{padding:8px 6px}html[lang=en] .nav .btn{padding:0 12px;font-size:14px}html[lang=en] .langsw{margin-left:4px}}
+@media(max-width:420px){.nav{gap:10px}.brand{gap:8px;font-size:19px}.brand img{width:36px}.brand .ko{font-size:11.5px}.brand .ipa{font-size:10px}.langsw{padding:0 9px;font-size:13px;min-height:38px}.burger{width:42px;height:40px}}
+@media(max-width:350px){.brand .ko{display:none}}
