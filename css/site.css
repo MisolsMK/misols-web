@@ -341,3 +341,25 @@ main .where li p{margin-top:4px}
 @media(min-width:1021px) and (max-width:1240px){html[lang=en] .nav{gap:12px}html[lang=en] .menu{gap:0;font-size:14px}html[lang=en] .menu a{padding:8px 6px}html[lang=en] .nav .btn{padding:0 12px;font-size:14px}html[lang=en] .langsw{margin-left:4px}}
 @media(max-width:420px){.nav{gap:10px}.brand{gap:8px;font-size:19px}.brand img{width:36px}.brand .ko{font-size:11.5px}.brand .ipa{font-size:10px}.langsw{padding:0 9px;font-size:13px;min-height:38px}.burger{width:42px;height:40px}}
 @media(max-width:350px){.brand .ko{display:none}}
+
+/* 개인정보 처리방침 · 링크 (2026-12-16) */
+.policy{max-width:860px}
+.policy h2{font-size:21px;margin:34px 0 10px}
+.policy p,.policy li{line-height:1.75;color:var(--ink)}
+.policy ul{padding-left:1.2em;margin:8px 0}
+.policy .pdate{color:var(--mute);font-weight:600}
+.policy .tw{overflow-x:auto;margin:12px 0}
+.policy table{border-collapse:collapse;width:100%;min-width:420px}
+.policy th,.policy td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top;font-size:15px}
+.policy th{background:var(--card);width:30%;font-weight:650;white-space:nowrap}
+.policy a{color:var(--acc)}
+footer a.mlink,footer a.plink{color:inherit;text-decoration:underline;text-underline-offset:3px}
+footer a.plink{font-weight:700}
+a.mlink{color:var(--acc)}
+.pnote{margin-top:4px}
+.pnote a{color:var(--acc);text-decoration:underline}
+.brl{margin-top:auto;padding-top:8px;font-weight:650;color:var(--acc)}
+.doc{scroll-margin-top:96px}
+.doc:target{outline:2px solid var(--acc);outline-offset:3px}
+.line .brl{align-self:flex-start}
+.policy table{min-width:0}.policy td{overflow-wrap:anywhere}@media(max-width:520px){.policy th{white-space:normal;width:34%}.policy th,.policy td{padding:9px 10px;font-size:14.5px}}
