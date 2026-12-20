@@ -34,16 +34,20 @@
   /* 소식 페이지 게시판 */
   const board = $('#board');
   if (board) {
-    const PER = 6;
+    let PER = 10;
+    const perEl = $('#per');
+    try { const sv = localStorage.getItem('misols-per'); if (sv !== null && perEl.querySelector(`option[value="${sv}"]`)) PER = +sv; } catch (e) {}
+    perEl.value = String(PER);
     let cat = 'all', page = 1, q = '';
     const listEl = $('#boardList'), postEl = $('#post');
     const filtered = () => sorted().filter(p => (cat === 'all' || p.c === cat) && (!q || (p.t + ' ' + p.b.join(' ')).toLowerCase().includes(q)));
     const list = () => {
-      const rows = filtered(), pages = Math.max(1, Math.ceil(rows.length / PER));
+      const rows = filtered(), per = PER || rows.length || 1, pages = Math.max(1, Math.ceil(rows.length / per));
       if (page > pages) page = pages;
-      const v = rows.slice((page - 1) * PER, page * PER);
+      const v = rows.slice((page - 1) * per, page * per);
       $('#cnt').textContent = T.count(rows.length);
       $('#bl').innerHTML = v.length ? v.map(p => `<li class="${p.pin ? 'pin' : ''}"><a href="#post-${p.id}"><span class="no">${p.pin ? T.pin : (p.ext ? '↗' : p.id)}</span><span class="${CLS[p.c]}">${CAT[p.c]}</span><span class="t">${esc(p.t)}${exTag(p)}</span><time datetime="${p.d}">${dot(p.d)}</time></a></li>`).join('') : `<li class="empty">${T.none}</li>`;
+      $('#pager').hidden = pages === 1;
       $('#pager').innerHTML = `<button data-p="${page - 1}" ${page === 1 ? 'disabled' : ''} aria-label="${T.prev}">‹</button>` + Array.from({ length: pages }, (_, i) => `<button data-p="${i + 1}" ${i + 1 === page ? 'aria-current="page"' : ''}>${i + 1}</button>`).join('') + `<button data-p="${page + 1}" ${page === pages ? 'disabled' : ''} aria-label="${T.next}">›</button>`;
     };
     const showList = () => { postEl.hidden = true; listEl.hidden = false; list(); };
@@ -65,6 +69,7 @@
     });
     $('#q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); page = 1; list(); });
     $('#find').addEventListener('submit', e => e.preventDefault());
+    perEl.addEventListener('change', () => { PER = +perEl.value; page = 1; try { localStorage.setItem('misols-per', perEl.value); } catch (e) {} list(); });
     $('#pager').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.disabled) return; page = +b.dataset.p; list(); });
     window.addEventListener('hashchange', route);
     route();

@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="en" href="https://misols.com/en/news.html">
 <link rel="alternate" hreflang="x-default" href="https://misols.com/news.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../css/site.css?v=20261216b">
+<link rel="stylesheet" href="../css/site.css?v=20261220a">
 </head>
 <body>
 <header class="top">
@@ -39,10 +39,12 @@
 .tabs button{min-height:42px;padding:0 18px;border-radius:21px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-family:inherit;font-size:15px;font-weight:650;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .find{display:flex;gap:10px;align-items:center;flex:1 1 18em;max-width:28em}
+.per{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:14.5px;color:var(--mute)}
+.per select{min-height:46px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-family:inherit;font-size:15px}
 .find input{flex:1;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-family:inherit;font-size:16px}
 .bl{list-style:none;border-top:2px solid var(--ink)}
 .bl li{border-bottom:1px solid var(--line)}
-.bl a{display:grid;grid-template-columns:4em 7.5em minmax(0,1fr) 7em;gap:14px;align-items:center;padding:17px 4px;min-height:58px}
+.bl a{display:grid;grid-template-columns:4em 7.5em minmax(0,1fr) 7em;gap:14px;align-items:center;padding:11px 4px;min-height:48px}
 .bl a:hover{background:var(--mist)}
 .bl .no,.bl time{color:var(--mute);font-size:14.5px;white-space:nowrap}
 .bl time{text-align:right}
@@ -74,7 +76,7 @@
         <button role="tab" data-c="talk" aria-selected="false">Talks &amp; papers</button>
         <button role="tab" data-c="column" aria-selected="false">Columns</button>
       </div>
-      <form class="find" id="find" role="search"><input id="q" type="search" placeholder="Search titles and text" aria-label="Search the board"><span class="mute small" id="cnt"></span></form>
+      <form class="find" id="find" role="search"><input id="q" type="search" placeholder="Search titles and text" aria-label="Search the board"><span class="mute small" id="cnt"></span><label class="per"><span>Show</span><select id="per" aria-label="Posts per page"><option value="10">10</option><option value="20">20</option><option value="50">50</option><option value="0">All</option></select></label></form>
     </div>
     <div id="boardList"><ol class="bl" id="bl"></ol><div class="pager" id="pager"></div></div>
     <article id="post" hidden></article>
@@ -95,7 +97,7 @@
     <p class="ainote">Equipment and facility images on this site are AI-generated concept images and differ from actual products.</p>
   </div>
 </footer>
-<script src="../js/posts_en.js?v=20261216b"></script>
-<script src="../js/site.js?v=20261216b"></script>
+<script src="../js/posts_en.js?v=20261220a"></script>
+<script src="../js/site.js?v=20261220a"></script>
 </body>
 </html>
