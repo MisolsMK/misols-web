@@ -376,3 +376,12 @@ a.mlink{color:var(--acc)}
 .phero+.band,.phero+style+.band{padding-top:clamp(36px,4.5vw,60px)}
 @media(max-width:720px){.phero{padding-block:28px 32px}.phero h1{font-size:28px}.phero p{font-size:16px}.phero .g2>div:last-child img{height:auto;aspect-ratio:16/9}}
 @media(max-width:720px){.phero .in.g2,.phero .g2{grid-template-columns:1fr;gap:20px}.phero .g2>div:last-child img{aspect-ratio:auto;height:190px}}
+
+/* 지식재산 (2026-12-21) */
+.ipg{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+.ipg li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.ipg b{font-size:34px;line-height:1;color:var(--navy);font-weight:800}
+.ipg b small{font-size:16px;font-weight:700;margin-left:3px}
+.ipg span{font-size:15px;color:var(--ink);font-weight:600;line-height:1.45}
+.ipn{margin-top:14px;font-size:14px;color:var(--mute);line-height:1.65}
+@media(max-width:420px){.ipg li{padding:14px}.ipg b{font-size:28px}}
