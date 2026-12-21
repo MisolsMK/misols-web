@@ -385,3 +385,4 @@ a.mlink{color:var(--acc)}
 .ipg span{font-size:15px;color:var(--ink);font-weight:600;line-height:1.45}
 .ipn{margin-top:14px;font-size:14px;color:var(--mute);line-height:1.65}
 @media(max-width:420px){.ipg li{padding:14px}.ipg b{font-size:28px}}
+.rsch h3{font-size:18px;margin:4px 0 14px}.rsch .talks{margin-top:0}.ipl a{color:var(--acc);text-decoration:underline}
