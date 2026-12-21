@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="en" href="https://misols.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://misols.com/">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../css/site.css?v=20261221b">
+<link rel="stylesheet" href="../css/site.css?v=20261221c">
 </head>
 <body>
 <header class="top">
@@ -80,7 +80,12 @@
 .proof div{padding:22px 22px 8px 0}
 .proof div+div{padding-left:22px;border-left:1px solid var(--line)}
 .proof b{display:block;font-size:18px;margin-bottom:4px}
+.proof.p4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof.p4 b{font-size:17px;letter-spacing:-.01em}
+.proof .pl{color:var(--acc);text-decoration:underline;white-space:nowrap}
+@media(max-width:1180px) and (min-width:761px){.proof.p4{grid-template-columns:repeat(2,minmax(0,1fr))}.proof.p4 div:nth-child(3){padding-left:0;border-left:0}.proof.p4 div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:760px){.proof{grid-template-columns:1fr}.proof div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){.proof.p4{grid-template-columns:1fr}.proof.p4 div{padding-right:0}}
 #latest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .nl{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--ink);padding-top:16px}
 .nl .tag{align-self:flex-start}
@@ -160,8 +165,10 @@
 <section class="band mist">
   <div class="in">
     <h2>Our technology, validated since founding</h2>
-    <div class="proof">
-      <div><b>Two government projects</b><span class="mute">Right after founding, we became sole lead of a startup growth R&amp;D project and a joint participant in a Scale-up TIPS project.</span></div>
+    <p class="lead">In our first year, government project selection, patent filings and international conference talks have recognized our technology.</p>
+    <div class="proof p4">
+      <div><b>Two government R&amp;D projects</b><span class="mute">Awarded right after founding, through external expert evaluation. We are sole lead of a startup growth R&amp;D project and a joint participant in a Scale-up TIPS project.</span></div>
+      <div><b>13 patents filed, 20+ to come</b><span class="mute">Our first year of R&amp;D led to 13 Korean patent applications in December 2026, with more than 20 further applications in preparation and international (PCT) filings planned. <a class="pl" href="technology.html#ip">See research output</a></span></div>
       <div><b>Two oral talks at RSNA 2026</b><span class="mute">Our next-generation GaN photon-counting detector research was peer reviewed and presented orally at the RSNA annual meeting.</span></div>
       <div><b>Selected by SBA</b><span class="mute">Selected for the Seoul Business Agency startup growth program; our head office and AI lab will move to Seoul Startup Hub M+ in Magok in January 2027.</span></div>
     </div>
@@ -196,7 +203,7 @@
     <p class="ainote">Equipment and facility images on this site are AI-generated concept images and differ from actual products.</p>
   </div>
 </footer>
-<script src="../js/posts_en.js?v=20261221b"></script>
-<script src="../js/site.js?v=20261221b"></script>
+<script src="../js/posts_en.js?v=20261221c"></script>
+<script src="../js/site.js?v=20261221c"></script>
 </body>
 </html>

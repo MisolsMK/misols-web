@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="en" href="https://misols.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://misols.com/">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/site.css?v=20261221b">
+<link rel="stylesheet" href="css/site.css?v=20261221c">
 </head>
 <body>
 <header class="top">
@@ -81,7 +81,12 @@
 .proof div{padding:22px 22px 8px 0}
 .proof div+div{padding-left:22px;border-left:1px solid var(--line)}
 .proof b{display:block;font-size:18px;margin-bottom:4px}
+.proof.p4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof.p4 b{font-size:17px;letter-spacing:-.01em}
+.proof .pl{color:var(--acc);text-decoration:underline;white-space:nowrap}
+@media(max-width:1180px) and (min-width:761px){.proof.p4{grid-template-columns:repeat(2,minmax(0,1fr))}.proof.p4 div:nth-child(3){padding-left:0;border-left:0}.proof.p4 div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:760px){.proof{grid-template-columns:1fr}.proof div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){.proof.p4{grid-template-columns:1fr}.proof.p4 div{padding-right:0}}
 #latest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .nl{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--ink);padding-top:16px}
 .nl .tag{align-self:flex-start}
@@ -161,8 +166,10 @@
 <section class="band mist">
   <div class="in">
     <h2>설립 후 기술력을 검증받고 있습니다</h2>
-    <div class="proof">
-      <div><b>정부 과제 2건 수탁</b><span class="mute">설립 직후 창업성장기술개발 과제를 단독으로 주관하고, 스케일업 팁스 과제를 공동으로 수행하고 있습니다.</span></div>
+    <p class="lead">설립 첫해에 정부 과제 선정, 특허 출원, 국제 학회 발표로 기술력을 인정받았습니다.</p>
+    <div class="proof p4">
+      <div><b>설립 직후 정부 과제 2건 수탁</b><span class="mute">외부 전문가 평가를 거쳐 선정되는 정부 R&amp;D 과제입니다. 창업성장기술개발 과제는 단독으로 주관하고, 스케일업 팁스 과제는 공동으로 수행하고 있습니다.</span></div>
+      <div><b>특허 13건 출원 · 20건 이상 준비</b><span class="mute">설립 첫해의 연구개발 성과로 2026년 12월 국내 특허 13건을 출원했고, 20건 이상을 더 준비하고 있습니다. 해외(PCT) 출원도 준비 중입니다. <a class="pl" href="technology.html#ip">연구 성과 보기</a></span></div>
       <div><b>RSNA 2026 구연 2건</b><span class="mute">차세대 GaN 광자계수 검출기 연구를 북미영상의학회에서 구연으로 발표해 학술 검증을 받았습니다.</span></div>
       <div><b>SBA 창업성장지원 기업 선정</b><span class="mute">서울창업허브 M+(마곡)에 입주해 2027년 1월 본점과 인공지능연구소를 옮길 예정입니다.</span></div>
     </div>
@@ -197,8 +204,8 @@
     <p class="ainote">이 사이트의 장비 · 시설 이미지는 AI로 만든 개념 이미지이며 실제 제품과 다릅니다.</p>
   </div>
 </footer>
-<script src="js/posts.js?v=20261221b"></script>
-<script src="js/feed.js?v=20261221b"></script>
-<script src="js/site.js?v=20261221b"></script>
+<script src="js/posts.js?v=20261221c"></script>
+<script src="js/feed.js?v=20261221c"></script>
+<script src="js/site.js?v=20261221c"></script>
 </body>
 </html>
