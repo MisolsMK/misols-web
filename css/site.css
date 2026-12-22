@@ -387,3 +387,4 @@ a.mlink{color:var(--acc)}
 @media(max-width:420px){.ipg li{padding:14px}.ipg b{font-size:28px}}
 .rsch h3{font-size:18px;margin:4px 0 14px}.rsch .talks{margin-top:0}.ipl a{color:var(--acc);text-decoration:underline}
 @media(max-width:1320px) and (min-width:761px){html[lang=en] .proof.p4{grid-template-columns:repeat(2,minmax(0,1fr))}html[lang=en] .proof.p4 div:nth-child(3){padding-left:0;border-left:0}html[lang=en] .proof.p4 div:nth-child(n+3){border-top:1px solid var(--line)}}
+.rsch .rsub{margin-top:26px}
