@@ -124,4 +124,38 @@
       ov.hidden = false; document.documentElement.style.overflow = 'hidden'; x.focus();
     }));
   }
+
+  /* 첫 화면 알림 팝업 (js/popup.js) */
+  (() => {
+    const P = window.MISOLS_POPUP;
+    const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    if (!P || !P.on || !/\/(index\.html)?$/.test(location.pathname)) return;
+    const C = P[document.documentElement.lang === 'en' ? 'en' : 'ko'] || {};
+    const now = new Date().toISOString().slice(0, 10);
+    const items = (C.items || []).filter(i => !i.until || i.until >= now);
+    if (!items.length) return;
+    const KEY = 'misols-popup-' + P.id;
+    try { if (localStorage.getItem(KEY) === now) return; } catch (e) {}
+    const ov = document.createElement('div');
+    ov.className = 'pop';
+    ov.innerHTML = `<div class="pop-box" role="dialog" aria-modal="true" aria-labelledby="pop-t">
+      <div class="pop-hd"><h2 id="pop-t">${esc(C.title || '')}</h2><button type="button" class="pop-x" aria-label="${esc(C.close)}">×</button></div>
+      <ul class="pop-list">${items.map(i => `<li><b>${esc(i.t)}</b><p>${esc(i.b || '')}</p>${i.l ? `<a href="${esc(i.l)}"${i.ext ? ' target="_blank" rel="noopener"' : ''}>${esc(i.lt || '')} →</a>` : ''}</li>`).join('')}</ul>
+      <div class="pop-ft"><button type="button" class="pop-today">${esc(C.today)}</button><button type="button" class="pop-close">${esc(C.close)}</button></div>
+    </div>`;
+    const prev = document.activeElement;
+    const close = () => { ov.remove(); document.documentElement.classList.remove('pop-open'); document.removeEventListener('keydown', onKey); if (prev && prev.focus) prev.focus(); };
+    const onKey = e => {
+      if (e.key === 'Escape') close();
+      if (e.key === 'Tab') { const f = [...ov.querySelectorAll('a,button')]; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); } }
+    };
+    ov.addEventListener('click', e => { if (e.target === ov) close(); });
+    ov.querySelector('.pop-x').onclick = close;
+    ov.querySelector('.pop-close').onclick = close;
+    ov.querySelector('.pop-today').onclick = () => { try { localStorage.setItem(KEY, now); } catch (e) {} close(); };
+    ov.querySelectorAll('.pop-list a').forEach(a => a.addEventListener('click', () => { if (!a.target) close(); }));
+    document.body.append(ov); document.documentElement.classList.add('pop-open');
+    document.addEventListener('keydown', onKey);
+    ov.querySelector('.pop-close').focus();
+  })();
 }

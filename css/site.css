@@ -388,3 +388,27 @@ a.mlink{color:var(--acc)}
 .rsch h3{font-size:18px;margin:4px 0 14px}.rsch .talks{margin-top:0}.ipl a{color:var(--acc);text-decoration:underline}
 @media(max-width:1320px) and (min-width:761px){html[lang=en] .proof.p4{grid-template-columns:repeat(2,minmax(0,1fr))}html[lang=en] .proof.p4 div:nth-child(3){padding-left:0;border-left:0}html[lang=en] .proof.p4 div:nth-child(n+3){border-top:1px solid var(--line)}}
 .rsch .rsub{margin-top:26px}
+
+/* 유튜브 링크 · 첫 화면 팝업 (2026-12-25) */
+.foot .social{margin-top:16px}
+.foot .social a{display:inline-flex;align-items:center;gap:8px;color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:7px 12px;font-weight:600}
+.foot .social a:hover{background:rgba(255,255,255,.08)}
+.foot .social svg{color:#ff3b30}
+.foot .social small{font-weight:500;color:rgba(255,255,255,.65);margin-left:2px}
+.pop-open{overflow:hidden}
+.pop{position:fixed;inset:0;z-index:1000;background:rgba(8,20,40,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.pop-box{background:#fff;color:var(--ink);width:min(520px,100%);max-height:calc(100vh - 40px);overflow:auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.pop-hd{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--navy);color:#fff;border-radius:14px 14px 0 0}
+.pop-hd h2{font-size:18px;margin:0;color:#fff}
+.pop-x{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;padding:0 4px}
+.pop-list{list-style:none;margin:0;padding:6px 22px}
+.pop-list li{padding:16px 0;border-bottom:1px solid var(--line)}
+.pop-list li:last-child{border-bottom:0}
+.pop-list b{display:block;font-size:16.5px;line-height:1.4;margin-bottom:5px}
+.pop-list p{font-size:14.5px;line-height:1.65;color:var(--mute);margin:0 0 6px}
+.pop-list a{font-size:14.5px;font-weight:650;color:var(--acc)}
+.pop-ft{display:flex;justify-content:space-between;gap:10px;padding:12px 22px 16px;border-top:1px solid var(--line);background:var(--card,#f5f7fa);border-radius:0 0 14px 14px}
+.pop-ft button{min-height:42px;padding:0 14px;border-radius:8px;font:inherit;font-size:14.5px;cursor:pointer}
+.pop-today{background:none;border:1px solid var(--line);color:var(--mute)}
+.pop-close{background:var(--navy);border:0;color:#fff;font-weight:650;padding:0 22px}
+@media(max-width:420px){.pop{padding:12px}.pop-hd,.pop-list,.pop-ft{padding-left:16px;padding-right:16px}.pop-list b{font-size:15.5px}}
